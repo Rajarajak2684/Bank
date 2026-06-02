@@ -1,0 +1,11 @@
+101	Dr.Satish	fever	wednesday	2pm-6pm
+102	Dr.Priyanka	typhoid	Monday	12pm-4pm
+103	Dr.Amit	cancer	thursday	9am-12
+104	Dr.Neha	polio	wednesday	2pm-4pm
+105	Dr.Atul	dengue	all_day	9am-12
+106	dr.hemant	tb	thursday	10am-2pm
+107	Dr.Mona	migraine	monday	1pm-4pm
+108	Dr.shivam	diabets	tuesday	2pm-4pm
+109	Dr.viswajeet	asthama	all_day	9am-11am
+110	Dr.Heena	kidney	saturday	2pm-6pm
+111	Dr.shivam	high_bp	all_day	3pm-5pm

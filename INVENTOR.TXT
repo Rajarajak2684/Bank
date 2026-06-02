@@ -1,0 +1,3 @@
+101	mask	34	63	2142
+102	stethscope	5	1700	8500
+103	scissors	5	200	1000

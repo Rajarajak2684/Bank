@@ -1,0 +1,7 @@
+101	hero	35	male	cancer	Dr.Amit
+102	heroine	46	feamale	fever	Dr.Satish
+103	sahul	45	male	migraine	Dr.Mona
+104	kaushal	25	male	fever	Dr.Satish
+105	raja	96	male	high_bp	Dr.shivam
+106	dharmendra	88	male	cancer	Dr.Amit
+107	richa	56	female	tb	dr.hemant

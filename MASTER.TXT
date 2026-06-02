@@ -1,0 +1,7 @@
+101	Shivam	35	Male	Diabets	dr.anurag
+102	Raja	22	male	fever	dr.shyam
+103	dev	95	cancer	cancer	dr.anurag
+104	kamlesh	56	male	jaundice	dr.kumar
+105	harsh	50	male	diabets	dr.patel
+106	sita	45	female	diabets	dr.patel
+107	pushpa	56	male	typhoid	dr.kamlesh
